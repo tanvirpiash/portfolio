@@ -76,6 +76,34 @@ export const projects: Project[] = [
       ],
    },
    {
+      name: 'HRIS',
+      tagline: 'People-first HR information system',
+      description:
+         'Employees keep their own profiles up to date (family, addresses, qualifications, employment history, training, nominees and documents) while HR gets a company directory, headcount overview and Excel export. Every section is generated from one field definition: validation, forms and tables.',
+      stack: [
+         'Next.js 16',
+         'React 19',
+         'TypeScript',
+         'tRPC',
+         'Better Auth',
+         'Drizzle ORM',
+         'Neon Postgres',
+         'Vercel Blob',
+         'Zod',
+         'React Hook Form',
+         'TanStack Query',
+         'TanStack Charts',
+         'shadcn/ui',
+         'Base UI',
+         'Tailwind CSS',
+         'Bun',
+      ],
+      links: [
+         { label: 'GitHub', href: 'https://github.com/tanvirpiash/hris' },
+         { label: 'Live Demo', href: 'https://hris-mu-ten.vercel.app' },
+      ],
+   },
+   {
       name: 'Scoutly',
       tagline: 'Lead-referral admin panel',
       description:
