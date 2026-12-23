@@ -48,6 +48,34 @@ export const projects: Project[] = [
       links: [{ label: 'Live Demo', href: 'https://innflow-roan.vercel.app' }],
    },
    {
+      name: 'Log Monitor',
+      tagline: 'Live fibre network monitoring console',
+      description:
+         'Monitors OLTs, PON ports and ~10,000 customer ONUs with alarms raised as readings change. Live updates stream over tRPC Server-Sent Events instead of polling, and large history is paginated, bucketed and pruned in the database.',
+      stack: [
+         'Next.js 16',
+         'React 19',
+         'TypeScript',
+         'tRPC (SSE)',
+         'Better Auth',
+         'Drizzle ORM',
+         'Neon Postgres',
+         'PGlite',
+         'TanStack Query',
+         'TanStack Charts',
+         'shadcn/ui',
+         'Base UI',
+         'Tailwind CSS',
+         'ExcelJS',
+         'Bun',
+         'Vercel',
+      ],
+      links: [
+         { label: 'GitHub', href: 'https://github.com/tanvirpiash/log-monitor' },
+         { label: 'Live Demo', href: 'https://log-monitor.vercel.app' },
+      ],
+   },
+   {
       name: 'Scoutly',
       tagline: 'Lead-referral admin panel',
       description:
