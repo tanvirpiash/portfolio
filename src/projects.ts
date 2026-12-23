@@ -85,4 +85,15 @@ export const projects: Project[] = [
       stack: ['React Native', 'Expo', 'Bluetooth (BLE)', 'Kotlin', 'SQLite', 'TanStack Query', 'Zustand'],
       links: [{ label: 'GitHub', href: 'https://github.com/tanvirpiash/rea-qcy-app' }],
    },
+   {
+      name: 'Portfolio Game',
+      tagline: 'Interactive room-game portfolio',
+      description:
+         'A pixel-art room you walk around by tapping or clicking. Each object opens a dialogue box with my experience, projects, skills, awards and contact details.',
+      stack: ['JavaScript', 'Kaboom.js', 'Vite', 'Tailwind CSS', 'Marked'],
+      links: [
+         { label: 'GitHub', href: 'https://github.com/tanvirpiash/portfolio-game' },
+         { label: 'Play', href: 'https://portfolio-game-lovat.vercel.app' },
+      ],
+   },
 ];
