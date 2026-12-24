@@ -76,6 +76,36 @@ export const projects: Project[] = [
       ],
    },
    {
+      name: 'IPTSP Console',
+      tagline: 'Telephony recharge and regulator reports',
+      description:
+         'Operations console for an IP telephony provider: staff queue subscriber recharges with the VAT split worked out, approvers approve or reject each number and the ledger balance updates, and finance gets the BTRC call reports (domestic, OTT, IGW) with totals and Excel exports. Five roles, enforced on the server.',
+      stack: [
+         'Next.js 16',
+         'React 19',
+         'TypeScript',
+         'tRPC',
+         'Better Auth',
+         'Drizzle ORM',
+         'Neon Postgres',
+         'PGlite',
+         'TanStack Query',
+         'TanStack Table',
+         'React Hook Form',
+         'Zod',
+         'shadcn/ui',
+         'Base UI',
+         'Tailwind CSS',
+         'ExcelJS',
+         'Bun',
+         'Vercel',
+      ],
+      links: [
+         { label: 'GitHub', href: 'https://github.com/tanvirpiash/iptsp' },
+         { label: 'Live Demo', href: 'https://iptsp-psi.vercel.app' },
+      ],
+   },
+   {
       name: 'HRIS',
       tagline: 'People-first HR information system',
       description:
