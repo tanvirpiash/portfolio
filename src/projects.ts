@@ -156,6 +156,14 @@ export const projects: Project[] = [
       ],
    },
    {
+      name: 'Agent Browser',
+      tagline: 'Any AI agent, your real browser',
+      description:
+         'Lets any AI agent CLI (OpenCode, Codex, Gemini CLI, aider and others) drive your own browser with any model, including free and local ones. A Chrome extension and a small local hub expose the same tools as Claude in Chrome, as a shell command or an MCP server, with the same safety features: its own tab group, per-site approval, a Stop button and hidden password fields.',
+      stack: ['JavaScript', 'Chrome Extensions (MV3)', 'MCP', 'WebSocket', 'Bun'],
+      links: [{ label: 'GitHub', href: 'https://github.com/tanvirpiash/agent-browser' }],
+   },
+   {
       name: 'Fern Wallet',
       tagline: 'Personal finance app for Android',
       description:
